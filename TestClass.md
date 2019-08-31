@@ -6,5 +6,6 @@ new TestClass(Coolness coolness);
 ```
 
 ### Functions:
+
 #### void doSomething
 Does Something
