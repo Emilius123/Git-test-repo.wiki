@@ -1,6 +1,6 @@
 # TestClass
 ### Well, this is more than just a test class!
-#### Constructor:
+### Constructor:
 ```java
 new TestClass(Coolness coolness);
 ```
